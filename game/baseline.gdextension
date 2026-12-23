@@ -1,0 +1,9 @@
+[configuration]
+entry_symbol = "baseline_init"
+compatibility_minimum = "4.8"
+
+[libraries]
+linux.debug.x86_64 = "res://bin/libbaseline.so"
+linux.release.x86_64 = "res://bin/libbaseline.release.so"
+windows.debug.x86_64 = "res://bin/baseline.dll"
+windows.release.x86_64 = "res://bin/baseline.dll"

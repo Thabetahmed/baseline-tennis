@@ -1,0 +1,17 @@
+# Downloaded or built, see README.md
+/tools/*
+!/tools/get.sh
+!/tools/zipget.py
+/dist/
+/assets_src/
+/game/.godot/
+/game/bin/
+/game/cpp/build/
+/game/cpp/godot-cpp/
+/game/export_presets.cfg
+/game/override.cfg
+__pycache__/
+# Full-size recordings stay on the computer that made them
+/media/*
+!/media/gameplay.*
+!/media/*.jpg

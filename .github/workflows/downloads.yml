@@ -1,0 +1,26 @@
+# Starts the published downloads on clean Windows and Linux machines and plays a short test match in them.
+name: Check downloads
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - shell: bash
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release download -R ${{ github.repository }} -p BaselineTennis-Windows.zip && /c/Windows/System32/tar.exe -xf BaselineTennis-Windows.zip && cd BaselineTennis
+          ./BaselineTennis.exe --headless -- --selftest | tee ../log.txt; grep -q "SELFTEST: ALL PASS" ../log.txt && [ $(grep -c "^ERROR" ../log.txt) = 0 ]
+  linux:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release download -R ${{ github.repository }} -p BaselineTennis-Linux.zip && unzip -q BaselineTennis-Linux.zip && cd BaselineTennis
+          ./BaselineTennis.x86_64 --headless -- --selftest | tee ../log.txt; grep -q "SELFTEST: ALL PASS" ../log.txt && [ $(grep -c "^ERROR" ../log.txt) = 0 ]

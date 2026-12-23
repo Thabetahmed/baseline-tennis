@@ -1,0 +1,32 @@
+# Builds the game from a fresh copy and runs the tests, the same way the README tells people to.
+name: Build
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'media/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -qy ninja-build
+      - name: Physics, rules and network tests
+        run: game/cpp/quick.sh
+      - name: Build the game and play it with real key presses
+        run: ./play.sh --headless -- --selftest
+      - name: Two copies of the game play each other
+        run: game/cpp/tests/online.sh code
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install ninja
+      - name: Build the game and play it with real key presses
+        shell: cmd
+        run: play.bat --headless -- --selftest

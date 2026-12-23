@@ -1,0 +1,11 @@
+BASELINE TENNIS is made with work that others share freely. Thank you!
+
+Godot Engine 4.8 and its C++ bindings   https://godotengine.org   MIT license, see "Godot license.txt" and "Godot third-party notices.txt"
+MakeHuman                               https://static.makehumancommunity.org   people, clothes, hair and skins, CC0
+Poly Haven                              https://polyhaven.com   skies "Kloofendal 48d Partly Cloudy", "Belfast Sunset" and "Qwantani Night" (pure sky versions), CC0
+Barlow Condensed                        https://github.com/jpt/barlow   SIL Open Font License, see "Barlow Condensed license.txt"
+Carnegie Mellon University              http://mocap.cs.cmu.edu   running and walking
+
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+Read from the BVH conversion by B. Hahne.

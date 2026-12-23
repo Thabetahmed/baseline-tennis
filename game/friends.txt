@@ -1,0 +1,22 @@
+BASELINE TENNIS
+
+Start
+  Windows   Unpack the whole folder, then open BaselineTennis.exe.
+            Windows may say it does not know this program: choose "More info", then "Run anyway".
+            If the firewall asks, allow access. That is for playing each other directly.
+  Linux     Unpack, then run ./BaselineTennis.x86_64
+  The very first start prepares the graphics and can take up to a minute.
+
+Play a friend
+  One of you   PLAY A FRIEND, CREATE MATCH. The invitation code is copied: paste it in a chat.
+  The other    PLAY A FRIEND, JOIN MATCH, paste the code, CONNECT. The match starts by itself.
+  Both need the same version of the game.
+
+  It says a router blocks the connection?
+  Some mobile hotspots and company networks do. Try another network, or both install a free VPN
+  such as Tailscale and type the address shown under the code instead of the code.
+
+Keys
+  WASD or arrows  move, and aim while you hold a shot
+  J topspin   K slice   L flat   I lob   U drop shot
+  Hold the shot key early, let go just before the ball arrives. A gamepad works too.
