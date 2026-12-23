@@ -5,7 +5,7 @@
 **A 3D tennis game where every ball is real physics and every miss is yours.**
 Free for Windows and Linux. Play the computer, or a friend over the internet.
 
-[![Stars](https://img.shields.io/github/stars/Thabetahmed/baseline-tennis?style=for-the-badge&logo=github&label=Star&color=d1fa38)](https://github.com/Thabetahmed/baseline-tennis/stargazers)
+[![Stars](https://img.shields.io/github/stars/Thabetahmed/baseline-tennis?style=for-the-badge&logo=github&label=Star&color=d1fa38)](https://github.com/Thabetahmed/baseline-tennis)
 [![Release](https://img.shields.io/github/v/release/Thabetahmed/baseline-tennis?style=for-the-badge&label=Download&color=2d6cdf)](https://github.com/Thabetahmed/baseline-tennis/releases/latest)
 [![Build](https://img.shields.io/github/actions/workflow/status/Thabetahmed/baseline-tennis/build.yml?branch=main&style=for-the-badge&label=Build)](https://github.com/Thabetahmed/baseline-tennis/actions/workflows/build.yml)
 [![Godot 4.8](https://img.shields.io/badge/Godot-4.8-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org)
